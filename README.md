@@ -157,19 +157,19 @@ PySide6 기반 사용자 인터페이스를 구성하고 반복 분석, 결과 �
 
 ### 초기 실행 화면
 
-![Main Screen](screenshots/main.webp)
+![Main Screen](screenshots/main.png)
 
 ### 원본 음색 분석
 
-![Reference Analysis](screenshots/reference_analysis.webp)
+![Reference Analysis](screenshots/reference_analysis.png)
 
 ### 정밀 비교 결과 및 수정 가이드
 
-![Feedback](screenshots/feedback.webp)
+![Feedback](screenshots/feedback.png)
 
 ### 제작 이력 및 개선 추이
 
-![History](screenshots/history.webp)
+![History](screenshots/history.png)
 
 ## 9. 개발 결과 및 활용 사례
 
